@@ -50,5 +50,11 @@ npm install --save core-js es6-shim lite-server reflect-metadata rxjs systemjs z
 npm install
 5) npm install -g typings
 
+6) 교재의 모든 설정 js, json, app main.ts, index.html 들을 작성
+
+7) package.json 에 작성한 script의 명령어 기준으로 실행
+npm start
+
+8) 화면에 데이터 바인딩 된 hello 출력
 single page application
 
