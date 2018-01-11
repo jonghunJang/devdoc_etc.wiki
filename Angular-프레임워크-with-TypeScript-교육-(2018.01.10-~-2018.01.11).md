@@ -64,5 +64,33 @@ npm start
 
 single page application
 
+■ angular 실습 (2018.01.11)
+
 # 교육 소스 위치  
 https://github.com/seccoding/Angualr2-4-Sample 
+
+1. HTTP 통신하여  json 데이터 화면에 바인딩 예제
+ - 노드 서버 세팅 및 실행
+   - 교육자료에서 server.js 다운로드
+   - 노드 실행 가능하도록 세팅
+
+<pre><code>
+> server.js 지원 가능하도록 npm 인스톨 
+npm install -g express body-parser
+
+> 환경변수에 노드 시스템 변수 등록
+시스템 환경변수 -> 
+이름 : NODE_PATH
+값 : C:\Users\kosta\AppData\Roaming\npm\node_modules
+이름 : Path
+값 : 기존값;%NODE_PATH%
+
+> node server.js 실행시켜서 서버 띄운 후 웹스톰에서 프로젝트 실행 시켜서 데이터 정상 바인딩 확인 
+</code></pre>
+
+2. router 실습
+> router npm 설치  
+npm install --save @angular/router@5.1.3
+
+> bootstrap 설치  
+npm install --save bootstrap
