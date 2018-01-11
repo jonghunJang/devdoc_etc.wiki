@@ -34,6 +34,8 @@ npm install --save Dependency_Name
 @angular/core
 @angular/platform-browser
 @angular/platform-browser-dynamic
+@angular/forms
+@angular/http
 concurrently
 core-js
 es6-shim
@@ -44,7 +46,7 @@ systemjs
 zone.js
 
 npm install --save core-js es6-shim lite-server reflect-metadata rxjs systemjs zone.js
-
+npm install --save @angular/forms
 3) 기본으로 설치되는 node modules 라이브러리를 모두 삭제
 4) 위에서 지정한 dependecies 라이브러리만 재설치(배포 시 필요한 라이브러리만 배포하기 위함)
 npm install
