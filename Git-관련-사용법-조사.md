@@ -35,4 +35,11 @@ rebase는 'git rebase 브랜치' 에서 지정한 브랜치를 베이스로 기�
 [출처] https://blog.naver.com/skout90/221011007547
 
 ### git merge 관련 베스트 블로그
-http://fsd-jinss.tistory.com/45
+http://fsd-jinss.tistory.com/45  
+http://recoveryman.tistory.com/321?category=635733  
+
+https://jbt.github.io/markdown-editor/  
+
+https://gracefulsoul.github.io  
+
+지킬 나우 기본세팅이요 ㅋㅋ
