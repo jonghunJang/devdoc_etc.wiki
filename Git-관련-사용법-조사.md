@@ -43,3 +43,17 @@ https://jbt.github.io/markdown-editor/
 https://gracefulsoul.github.io  
 
 지킬 나우 기본세팅이요 ㅋㅋ
+
+
+GIT : 기본 개념 및 사용법  
+1. Working Directory : 커밋하기 전  
+2. Staging Area : 커밋 대기 상태  (modify 된 파일 (add명령어로 커밋 예약된 파일들))
+3. git directory : 커밋 완료  
+
+기초 명령  
+1. fetch : 로컬에 없고 리모트에 있는 데이터를 가져옴  
+2. pull : fetch 후 자동으로 merge  
+3. push : 커밋  
+
+
+
